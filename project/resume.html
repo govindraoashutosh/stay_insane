@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Builder | ResumeGuide</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">📄 ResumeGuide</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tips.html">Tips</a></li>
+          <li><a href="sample.html">Sample</a></li>
+          <li><a href="resume.html">Builder</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="nav-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+
+    <!-- ===== Page hero ===== -->
+    <header class="page-hero">
+      <h1>Resume Builder</h1>
+      <p>Fill in your details below and watch your resume build itself. Then print or save as PDF.</p>
+    </header>
+
+    <!-- ===== Builder ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="builder-grid">
+          <!-- Form -->
+          <form id="resumeForm" class="form-card no-print" novalidate>
+            <div class="form-group">
+              <label for="rName">Full Name *</label>
+              <input type="text" id="rName" placeholder="e.g. Aarav Sharma" />
+              <span class="err">This field is required</span>
+            </div>
+            <div class="form-group">
+              <label for="rEmail">Email *</label>
+              <input type="email" id="rEmail" placeholder="e.g. aarav@gmail.com" />
+              <span class="err">Enter a valid email</span>
+            </div>
+            <div class="form-group">
+              <label for="rPhone">Phone *</label>
+              <input type="tel" id="rPhone" placeholder="e.g. +91 98765 43210" />
+              <span class="err">This field is required</span>
+            </div>
+            <div class="form-group">
+              <label for="rAddress">Address</label>
+              <input type="text" id="rAddress" placeholder="City, State, India" />
+              <span class="err"></span>
+            </div>
+            <div class="form-group">
+              <label for="rObjective">Career Objective *</label>
+              <textarea id="rObjective" rows="3" placeholder="A short summary of your goals..."></textarea>
+              <span class="err">This field is required</span>
+            </div>
+            <div class="form-group">
+              <label for="rEducation">Education * (one per line)</label>
+              <textarea id="rEducation" rows="3" placeholder="B.Tech CSE - XYZ College - 2027 - CGPA 8.6"></textarea>
+              <span class="err">This field is required</span>
+            </div>
+            <div class="form-group">
+              <label for="rSkills">Skills * (one per line)</label>
+              <textarea id="rSkills" rows="3" placeholder="C, C++, Python, HTML, CSS"></textarea>
+              <span class="err">This field is required</span>
+            </div>
+            <div class="form-group">
+              <label for="rProjects">Projects (one per line)</label>
+              <textarea id="rProjects" rows="3" placeholder="Project Name - short description"></textarea>
+              <span class="err"></span>
+            </div>
+            <div class="form-group">
+              <label for="rExperience">Experience (one per line)</label>
+              <textarea id="rExperience" rows="3" placeholder="Internship / role - company - dates"></textarea>
+              <span class="err"></span>
+            </div>
+            <div class="form-group">
+              <label for="rCerts">Certifications (one per line)</label>
+              <textarea id="rCerts" rows="2" placeholder="Certification name - provider - year"></textarea>
+              <span class="err"></span>
+            </div>
+            <div class="form-group">
+              <label for="rLanguages">Languages</label>
+              <input type="text" id="rLanguages" placeholder="English, Hindi" />
+              <span class="err"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">🖨️ Print / Download Resume</button>
+          </form>
+
+          <!-- Live preview -->
+          <div id="livePreviewWrap">
+            <h3 style="margin-bottom:0.8rem" class="no-print">Live Preview</h3>
+            <div id="livePreview"></div>
+          </div>
+        </div>
+
+        <!-- ===== Checklist ===== -->
+        <div class="checklist no-print">
+          <h3>✅ Pre-Download Checklist</h3>
+          <p style="color:var(--text-muted);font-size:0.95rem">Tick all items before downloading your resume.</p>
+          <div class="progress"><div class="progress-bar" id="checklistBar"></div></div>
+          <p id="checklistCount" style="color:var(--text-muted);font-size:0.9rem">0 / 9 completed</p>
+          <label><input type="checkbox" /> Professional Email</label>
+          <label><input type="checkbox" /> Contact Number</label>
+          <label><input type="checkbox" /> Objective</label>
+          <label><input type="checkbox" /> Education</label>
+          <label><input type="checkbox" /> Skills</label>
+          <label><input type="checkbox" /> Projects</label>
+          <label><input type="checkbox" /> Experience</label>
+          <label><input type="checkbox" /> Grammar Check</label>
+          <label><input type="checkbox" /> ATS Friendly Format</label>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer no-print">
+      <div class="footer-grid">
+        <div>
+          <h4>📄 ResumeGuide</h4>
+          <p>A beginner-friendly Resume Builder Guidance website created as a B.Tech 2nd-year mini project.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="tips.html">Tips</a>
+          <a href="sample.html">Sample Resume</a>
+          <a href="resume.html">Resume Builder</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="mailto:hello@resumeguide.example">hello@resumeguide.example</a>
+          <a href="#">+91 98765 43210</a>
+          <a href="contact.html">Contact Form</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 ResumeGuide. Built as a B.Tech 2nd-year mini project.</div>
+    </footer>
+
+    <button id="scrollTop" aria-label="Scroll to top">↑</button>
+    <script src="script.js"></script>
+  </body>
+</html>

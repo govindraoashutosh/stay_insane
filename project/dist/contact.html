@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | ResumeGuide</title>
+    <link rel="stylesheet" crossorigin href="/assets/style-CopCw_jY.css">
+  </head>
+  <body>
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">📄 ResumeGuide</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tips.html">Tips</a></li>
+          <li><a href="sample.html">Sample</a></li>
+          <li><a href="resume.html">Builder</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="nav-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+
+    <!-- ===== Page hero ===== -->
+    <header class="page-hero">
+      <h1>Contact Us</h1>
+      <p>Have a question or feedback? Send us a message below.</p>
+    </header>
+
+    <!-- ===== Contact ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Form -->
+          <form id="contactForm" class="form-card" novalidate>
+            <div class="form-group">
+              <label for="cName">Name *</label>
+              <input type="text" id="cName" placeholder="Your name" />
+              <span class="err">Please enter your name</span>
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Email *</label>
+              <input type="email" id="cEmail" placeholder="you@example.com" />
+              <span class="err">Enter a valid email</span>
+            </div>
+            <div class="form-group">
+              <label for="cMessage">Message *</label>
+              <textarea id="cMessage" rows="5" placeholder="Write your message..."></textarea>
+              <span class="err">Please enter a message</span>
+            </div>
+            <button type="submit" class="btn btn-primary">📨 Send Message</button>
+            <div class="form-success" id="formSuccess"></div>
+          </form>
+
+          <!-- Info + social -->
+          <div class="card animate">
+            <h3>Get in Touch</h3>
+            <p style="margin-top:0.6rem">📧 hello@resumeguide.example</p>
+            <p>📱 +91 98765 43210</p>
+            <p>📍 Pune, Maharashtra, India</p>
+
+            <h3 style="margin-top:1.5rem">Follow Us</h3>
+            <div class="social-icons">
+              <a href="https://twitter.com" target="_blank" rel="noopener" class="sc-tw" aria-label="Twitter">𝕏</a>
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="sc-li" aria-label="LinkedIn">in</a>
+              <a href="https://www.instagram.com" target="_blank" rel="noopener" class="sc-ig" aria-label="Instagram">📷</a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="sc-gh" aria-label="GitHub">🐙</a>
+              <a href="https://www.facebook.com" target="_blank" rel="noopener" class="sc-fb" aria-label="Facebook">f</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <h4>📄 ResumeGuide</h4>
+          <p>A beginner-friendly Resume Builder Guidance website created as a B.Tech 2nd-year mini project.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="tips.html">Tips</a>
+          <a href="sample.html">Sample Resume</a>
+          <a href="resume.html">Resume Builder</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="mailto:hello@resumeguide.example">hello@resumeguide.example</a>
+          <a href="#">+91 98765 43210</a>
+          <a href="contact.html">Contact Form</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 ResumeGuide. Built as a B.Tech 2nd-year mini project.</div>
+    </footer>
+
+    <button id="scrollTop" aria-label="Scroll to top">↑</button>
+    <script src="script.js"></script>
+  </body>
+</html>
