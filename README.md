@@ -1,1 +1,1 @@
-this is my first priject
+this is my first project
